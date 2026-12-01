@@ -221,6 +221,15 @@ export default function LivestockTechnologyPage() {
               livestock monitoring sensors guide
             </Link>{" "}
             explains what each sensor measures and how it is powered and connected.
+            We also compare{" "}
+            <Link href="/blog/gps-cattle-tracking" className="underline decoration-[var(--ts-dark-green)]/30 underline-offset-2 hover:decoration-[var(--ts-dark-green)]">
+              GPS ear tags and collars
+            </Link>{" "}
+            and explain{" "}
+            <Link href="/blog/livestock-water-trough-monitoring" className="underline decoration-[var(--ts-dark-green)]/30 underline-offset-2 hover:decoration-[var(--ts-dark-green)]">
+              remote water trough monitoring
+            </Link>
+            .
           </p>
         </div>
       </section>

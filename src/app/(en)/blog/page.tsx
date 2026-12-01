@@ -17,6 +17,36 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    title: "GPS Cattle Tracking: Ear Tags vs Collars, LoRaWAN vs Satellite",
+    excerpt: "How cattle trackers work, ear tags vs collars on accuracy and battery, and when to choose LoRaWAN, cellular or satellite.",
+    href: "/blog/gps-cattle-tracking",
+    image: "/blog/gps-cattle-tracking/diagram.webp",
+  },
+  {
+    title: "Cattle Health Monitoring: Detecting Heat, Calving and Illness",
+    excerpt: "How activity, rumination and lying-time sensors flag heat, calving and early illness, and how to judge alert accuracy.",
+    href: "/blog/cattle-health-monitoring-sensors",
+    image: "/blog/cattle-health-monitoring-sensors/diagram.webp",
+  },
+  {
+    title: "Remote Water Trough Monitoring for Livestock",
+    excerpt: "Ultrasonic, pressure and float sensors, LoRaWAN or satellite links, and alerts that catch leaks before stock go without water.",
+    href: "/blog/livestock-water-trough-monitoring",
+    image: "/blog/livestock-water-trough-monitoring/diagram.webp",
+  },
+  {
+    title: "Poultry House Alarm Systems: What to Monitor",
+    excerpt: "Temperature, power, ventilation and water: what a poultry house alarm should watch, and how to make alerts reach someone fast.",
+    href: "/blog/poultry-house-alarm-systems",
+    image: "/blog/poultry-house-alarm-systems/diagram.webp",
+  },
+  {
+    title: "Soil Moisture Sensors for Smart Irrigation",
+    excerpt: "Capacitance, TDR, tensiometers and granular matrix sensors — plus placement depth, calibration and wireless connectivity.",
+    href: "/blog/soil-moisture-sensors-smart-irrigation",
+    image: "/blog/soil-moisture-sensors-smart-irrigation/diagram.webp",
+  },
+  {
     title: "How Virtual Fencing Collars Work: GNSS, Cues and Power Design",
     excerpt: "How a collar knows where the boundary is, how audio and electrical cues are sequenced, and what limits battery life.",
     href: "/blog/virtual-fencing-collars",

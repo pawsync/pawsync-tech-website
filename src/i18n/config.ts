@@ -21,6 +21,11 @@ export const routes = [
   "blog/lorawan-farm-network-planning",
   "blog/poultry-house-air-quality-sensors",
   "blog/virtual-fencing-collars",
+  "blog/cattle-health-monitoring-sensors",
+  "blog/gps-cattle-tracking",
+  "blog/livestock-water-trough-monitoring",
+  "blog/poultry-house-alarm-systems",
+  "blog/soil-moisture-sensors-smart-irrigation",
   "contact",
   "custom-electronics",
   "emergency-detection",
@@ -57,12 +62,17 @@ export const routeLastModified: Record<Route, string | Record<Locale, string>> =
   about: "2026-11-26",
   "animal-health-monitoring": "2026-11-22",
   "animal-tracking": { en: "2026-11-22", de: "2026-10-27", fr: "2026-10-27" },
-  blog: "2026-11-06",
+  blog: { en: "2026-12-01", de: "2026-11-06", fr: "2026-11-06" },
   "blog/iot-hardware-development-process": "2026-11-06",
   "blog/livestock-monitoring-sensors": "2026-11-06",
   "blog/lorawan-farm-network-planning": "2026-11-06",
   "blog/poultry-house-air-quality-sensors": "2026-11-06",
   "blog/virtual-fencing-collars": "2026-11-06",
+  "blog/cattle-health-monitoring-sensors": "2026-12-01",
+  "blog/gps-cattle-tracking": "2026-12-01",
+  "blog/livestock-water-trough-monitoring": "2026-12-01",
+  "blog/poultry-house-alarm-systems": "2026-12-01",
+  "blog/soil-moisture-sensors-smart-irrigation": "2026-12-01",
   contact: "2026-10-02",
   "custom-electronics": "2026-10-04",
   "emergency-detection": "2026-11-22",
@@ -80,6 +90,23 @@ export const routeLastModified: Record<Route, string | Record<Locale, string>> =
   solutions: "2026-10-27",
   "virtual-fencing": { en: "2026-11-22", de: "2026-10-27", fr: "2026-10-27" },
 };
+
+// Routes that exist only in some locales (e.g. English-only blog posts).
+// Every other route exists in all locales. Used by the sitemap, hreflang
+// alternates and the language switcher so they never point at a missing
+// translation.
+export const routeLocales: Partial<Record<Route, readonly Locale[]>> = {
+  "blog/cattle-health-monitoring-sensors": ["en"],
+  "blog/gps-cattle-tracking": ["en"],
+  "blog/livestock-water-trough-monitoring": ["en"],
+  "blog/poultry-house-alarm-systems": ["en"],
+  "blog/soil-moisture-sensors-smart-irrigation": ["en"],
+};
+
+export function localesFor(route: string): readonly Locale[] {
+  const clean = route.replace(/^\//, "") as Route;
+  return routeLocales[clean] ?? locales;
+}
 
 export function lastModifiedFor(locale: Locale, route: Route): string {
   const entry = routeLastModified[route];
@@ -127,7 +154,12 @@ export function localizeInternalHref(locale: Locale, href: string): string {
 // going to that locale's homepage.
 export function switchLocalePath(pathname: string, target: Locale): string {
   const match = pathname.match(/^\/(de|fr)(\/.*)?$/);
-  const unprefixed = match ? match[2] ?? "/" : pathname || "/";
+  let unprefixed = match ? match[2] ?? "/" : pathname || "/";
+  // No translation of this page in the target locale: go to the nearest
+  // page that has one (the blog index for posts, otherwise the homepage).
+  if (!localesFor(unprefixed).includes(target)) {
+    unprefixed = unprefixed.startsWith("/blog/") ? "/blog" : "/";
+  }
   if (target === "en") return unprefixed;
   return unprefixed === "/" ? `/${target}` : `/${target}${unprefixed}`;
 }
@@ -145,10 +177,14 @@ export function absoluteUrl(locale: Locale, route: string): string {
 // with x-default pointing at the English (unprefixed) URL.
 export function buildAlternates(locale: Locale, route: string): Metadata["alternates"] {
   const languages: Record<string, string> = {};
-  for (const l of locales) {
-    languages[l] = absoluteUrl(l, route);
+  const available = localesFor(route);
+  // A page with no translations gets no hreflang set at all.
+  if (available.length > 1) {
+    for (const l of available) {
+      languages[l] = absoluteUrl(l, route);
+    }
+    languages["x-default"] = absoluteUrl("en", route);
   }
-  languages["x-default"] = absoluteUrl("en", route);
 
   return {
     canonical: absoluteUrl(locale, route),
