@@ -157,6 +157,10 @@ const scope: ServiceScopeCopy = {
     {
       "label": "Livestock monitoring sensors explained",
       "href": "/blog/livestock-monitoring-sensors"
+    },
+    {
+      "label": "How sensors detect heat, calving and illness (article)",
+      "href": "/blog/cattle-health-monitoring-sensors"
     }
   ],
   "note": "This section describes custom engineering services. Health monitoring devices support, but do not replace, veterinary diagnosis. Reference designs on our Projects page are concepts and prototypes, not products available to purchase."

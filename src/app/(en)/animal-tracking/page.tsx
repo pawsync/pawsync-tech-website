@@ -133,6 +133,10 @@ const scope: ServiceScopeCopy = {
     {
       "label": "Planning a LoRaWAN farm network (article)",
       "href": "/blog/lorawan-farm-network-planning"
+    },
+    {
+      "label": "GPS cattle tracking: ear tags vs collars (article)",
+      "href": "/blog/gps-cattle-tracking"
     }
   ],
   "note": "This section describes custom engineering services. Reference designs on our Projects page are concepts and prototypes, not products available to purchase."

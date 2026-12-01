@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   Bell,
   Flame,
@@ -56,7 +57,11 @@ export default function PoultrySafetyWarning() {
           <p className="mt-4 text-lg text-white/60">
             Monitoring systems can help operators identify abnormal
             conditions earlier and respond according to their farm
-            procedures.
+            procedures. Our guide to{" "}
+            <Link href="/blog/poultry-house-alarm-systems" className="font-semibold text-white underline decoration-white/30 underline-offset-2 hover:decoration-white">
+              poultry house alarm systems
+            </Link>{" "}
+            covers what to monitor and how alerts should reach people.
           </p>
         </div>
 

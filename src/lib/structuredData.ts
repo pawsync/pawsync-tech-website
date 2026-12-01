@@ -61,6 +61,12 @@ export const blogPostDates = {
   "blog/poultry-house-air-quality-sensors": { published: "2026-11-06T00:30:00+05:00" },
   "blog/iot-hardware-development-process": { published: "2026-11-06T00:30:00+05:00" },
   "blog/lorawan-farm-network-planning": { published: "2026-11-06T00:30:00+05:00" },
+  // December 2026: English-only posts.
+  "blog/gps-cattle-tracking": { published: "2026-12-01T21:00:00+05:00" },
+  "blog/cattle-health-monitoring-sensors": { published: "2026-12-01T21:00:00+05:00" },
+  "blog/livestock-water-trough-monitoring": { published: "2026-12-01T21:00:00+05:00" },
+  "blog/poultry-house-alarm-systems": { published: "2026-12-01T21:00:00+05:00" },
+  "blog/soil-moisture-sensors-smart-irrigation": { published: "2026-12-01T21:00:00+05:00" },
 } satisfies Record<string, ArticleDates>;
 
 export type BlogPostRoute = keyof typeof blogPostDates;
