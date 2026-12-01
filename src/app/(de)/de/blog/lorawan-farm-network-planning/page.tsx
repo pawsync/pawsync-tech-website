@@ -12,7 +12,7 @@ import { blogPostingJsonLd, serializeJsonLd } from "@/lib/structuredData";
 export const metadata: Metadata = {
   title: "LoRaWAN in der Landwirtschaft: Hof-Funknetz planen | PawSync",
   description:
-    "LoRaWAN für den Betrieb planen: Gateway-Standort und Höhe, realistische Reichweite, EU868 und Duty Cycle, Batterielaufzeit, privates/öffentliches Netz.",
+    "LoRaWAN für den Hof planen und installieren: Gateway und Antenne für die Landwirtschaft wählen, realistische Reichweite, EU868, Batterielaufzeit.",
   alternates: buildAlternates("de", "blog/lorawan-farm-network-planning"),
   openGraph: buildOpenGraph("de", "blog/lorawan-farm-network-planning", {
     url: "/blog/lorawan-farm-network-planning/og-de.jpg",
@@ -124,6 +124,34 @@ export default function BlogArticleLorawanFarmNetworkDe() {
             <li><strong>Internetanbindung:</strong> per Ethernet vom Büro, Mobilfunkmodem oder Richtfunk. Ohne Anbindung sammelt das Gateway Daten, die niemand sieht.</li>
             <li><strong>Blitz- und Überspannungsschutz:</strong> Eine Außenantenne auf einem hohen Bauwerk braucht Überspannungsschutz und Erdung.</li>
           </ul>
+
+          <h2 className="font-[family-name:var(--font-manrope)] text-xl font-bold text-[var(--ts-navy)]">
+            Gateway und Antenne für die Landwirtschaft auswählen
+          </h2>
+          <p>
+            Auf dem Papier ähneln sich viele Gateways, doch ein Hof stellt höhere Anforderungen als ein Büro. Beim
+            Vergleich lohnt sich ein Blick auf diese Punkte:
+          </p>
+          <ul className="list-disc space-y-2 pl-6">
+            <li><strong>Außentauglichkeit:</strong> Ein Gateway auf Mast oder Silo braucht ein wetterfestes Gehäuse (IP65 oder besser), einen Temperaturbereich für Winter und Sommer vor Ort und Schutz vor Kondenswasser. Ein Innen-Gateway funktioniert, wenn nur die Antenne nach draußen kommt – dann aber mit kurzem, verlustarmem Kabel.</li>
+            <li><strong>Antennenanschluss und Antennenwahl:</strong> Ein Anschluss für eine externe Antenne erlaubt eine bessere Antenne an höherer Stelle. Eine Rundstrahlantenne (Kollinear) passt zu einem zentralen Gateway; eine Richtantenne kann einen entfernten Schlag oder einen zweiten Standort erreichen.</li>
+            <li><strong>Frequenzplan:</strong> Gateways werden für einen Frequenzplan gebaut. In Deutschland, Österreich und der Schweiz ist das EU868.</li>
+            <li><strong>Anbindung:</strong> Ethernet, WLAN oder eingebautes Mobilfunkmodem. Liegt der beste Montagepunkt weit vom Büro entfernt, erspart ein Mobilfunk-Gateway oft eine lange Kabelstrecke.</li>
+            <li><strong>Stromversorgung:</strong> Power over Ethernet vereinfacht die Mastmontage, weil ein Kabel Daten und Strom führt. Solarstandorte brauchen ein Gateway mit niedrigem, gut planbarem Verbrauch.</li>
+            <li><strong>Fernwartung:</strong> Statusüberwachung, Firmware-Updates und eine Meldung, wenn das Gateway offline geht. Ein unbemerkter Gateway-Ausfall ist ein häufiger Grund, warum ein Hofnetz verstummt.</li>
+          </ul>
+
+          <h2 className="font-[family-name:var(--font-manrope)] text-xl font-bold text-[var(--ts-navy)]">
+            Installation Schritt für Schritt
+          </h2>
+          <ol className="list-decimal space-y-2 pl-6">
+            <li><strong>Zuerst messen:</strong> Signal vom geplanten Gateway-Standort zu jedem Sensorstandort prüfen, bevor Hardware in Stückzahl gekauft wird.</li>
+            <li><strong>Gateway und Antenne montieren:</strong> Antenne so hoch wie praktikabel, mit Abstand zu Blechdächern und anderen Antennen; Steckverbindungen im Freien abdichten, Überspannungsschutz und Erdung vorsehen.</li>
+            <li><strong>Anbinden und registrieren:</strong> Internetverbindung herstellen, Gateway beim Netzwerkserver anmelden und prüfen, dass es online ist.</li>
+            <li><strong>Je einen Sensor pro Typ installieren:</strong> Prüfen, dass jeder Typ dem Netz beitritt, im erwarteten Intervall meldet und plausible Werte liefert.</li>
+            <li><strong>Ausrollen und dokumentieren:</strong> Restliche Geräte installieren und jeweils ID, Standort und Montagehöhe festhalten, damit Fehler später nachvollziehbar sind.</li>
+            <li><strong>Die ersten Wochen beobachten:</strong> Signalstärke, Spreizfaktor und verlorene Nachrichten je Gerät prüfen. Geräte, die dauerhaft mit dem höchsten Spreizfaktor senden, brauchen einen besseren Standort oder ein zweites Gateway.</li>
+          </ol>
 
           <h2 className="font-[family-name:var(--font-manrope)] text-xl font-bold text-[var(--ts-navy)]">
             Öffentliches, Community- oder privates Netz?

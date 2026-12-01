@@ -63,9 +63,9 @@ export const routeLastModified: Record<Route, string | Record<Locale, string>> =
   "animal-health-monitoring": "2026-11-22",
   "animal-tracking": { en: "2026-11-22", de: "2026-10-27", fr: "2026-10-27" },
   blog: { en: "2026-12-01", de: "2026-11-06", fr: "2026-11-06" },
-  "blog/iot-hardware-development-process": "2026-11-06",
+  "blog/iot-hardware-development-process": { en: "2026-11-06", de: "2026-11-06", fr: "2026-12-01" },
   "blog/livestock-monitoring-sensors": "2026-11-06",
-  "blog/lorawan-farm-network-planning": "2026-11-06",
+  "blog/lorawan-farm-network-planning": { en: "2026-12-01", de: "2026-12-01", fr: "2026-11-06" },
   "blog/poultry-house-air-quality-sensors": "2026-11-06",
   "blog/virtual-fencing-collars": "2026-11-06",
   "blog/cattle-health-monitoring-sensors": "2026-12-01",
@@ -88,7 +88,7 @@ export const routeLastModified: Record<Route, string | Record<Locale, string>> =
   "smart-feeding": "2026-10-27",
   "smart-irrigation": "2026-11-22",
   solutions: "2026-10-27",
-  "virtual-fencing": { en: "2026-11-22", de: "2026-10-27", fr: "2026-10-27" },
+  "virtual-fencing": "2026-12-01",
 };
 
 // Routes that exist only in some locales (e.g. English-only blog posts).
