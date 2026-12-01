@@ -12,7 +12,7 @@ import { blogPostingJsonLd, serializeJsonLd } from "@/lib/structuredData";
 export const metadata: Metadata = {
   title: "Développement de produit IoT : du prototype à la série | PawSync",
   description:
-    "Développer un produit électronique IoT : cahier des charges, preuve de concept, EVT, DVT et PVT, marquage CE, directive RED et Cyber Resilience Act.",
+    "Développer, prototyper et produire un produit IoT : cahier des charges, prototype, EVT, DVT, PVT, marquage CE, directive RED et Cyber Resilience Act.",
   alternates: buildAlternates("fr", "blog/iot-hardware-development-process"),
   openGraph: buildOpenGraph("fr", "blog/iot-hardware-development-process", {
     url: "/blog/iot-hardware-development-process/og-fr.jpg",
@@ -120,6 +120,43 @@ export default function BlogArticleIotHardwareDevelopmentFr() {
             C&apos;est là qu&apos;apparaissent les problèmes que masquent les cartes de développement : performances
             de l&apos;antenne dans le boîtier, courant de veille dix fois supérieur au prévu à cause d&apos;un seul
             circuit qui fuit, connecteur qui ne rentre pas. Prévoyez au moins une révision de carte.
+          </p>
+          <h3 className="font-[family-name:var(--font-manrope)] text-lg font-semibold text-[var(--ts-navy)]">
+            Prototyper un produit IoT : par où commencer ?
+          </h3>
+          <p>
+            Pour prototyper un objet connecté sans perdre de temps, l&apos;ordre compte autant que les outils :
+          </p>
+          <ol className="list-decimal space-y-2 pl-6">
+            <li>
+              <strong>Fixer ce que le prototype doit prouver.</strong> Portée radio, autonomie, précision d&apos;un
+              capteur ou ergonomie : un prototype qui tente de tout valider à la fois ne valide souvent rien.
+            </li>
+            <li>
+              <strong>Choisir les composants clés tôt.</strong> Microcontrôleur, module radio (LoRaWAN, LTE-M,
+              Bluetooth, Wi-Fi), capteurs et batterie conditionnent le schéma, le boîtier et la certification. Vérifiez
+              leur disponibilité et leur durée de vie annoncée avant de les adopter.
+            </li>
+            <li>
+              <strong>Concevoir le schéma et le circuit imprimé.</strong> Prévoir dès la première carte des points
+              de test, un connecteur de programmation et la mesure du courant, pour pouvoir diagnostiquer facilement.
+            </li>
+            <li>
+              <strong>Écrire un firmware minimal.</strong> Lire les capteurs, envoyer les données, dormir : c&apos;est
+              suffisant pour mesurer la consommation réelle et la qualité de la liaison radio.
+            </li>
+            <li>
+              <strong>Tester dans les conditions réelles.</strong> Une mesure sur l&apos;établi ne remplace pas un
+              essai sur le terrain, avec le boîtier, à la bonne température et à la bonne distance de la passerelle.
+            </li>
+            <li>
+              <strong>Noter chaque écart et réviser.</strong> Les enseignements du prototype alimentent directement
+              la conception EVT.
+            </li>
+          </ol>
+          <p>
+            Un boîtier imprimé en 3D suffit généralement à ce stade : il permet de vérifier l&apos;encombrement, la
+            position de l&apos;antenne et la pose, sans engager les coûts d&apos;un moule d&apos;injection.
           </p>
 
           <h2 className="font-[family-name:var(--font-manrope)] text-xl font-bold text-[var(--ts-navy)]">
@@ -235,6 +272,12 @@ export default function BlogArticleIotHardwareDevelopmentFr() {
           </h3>
           <p>
             Pour de très petites séries ou un pilote, un module prêt à l&apos;emploi ou un system-on-module peut être un raccourci judicieux. En série, une carte sur mesure est généralement plus compacte, moins chère à l&apos;unité et mieux adaptée au boîtier, à la batterie et à l&apos;antenne. Beaucoup de produits combinent les deux : un module radio pré-certifié sur une carte porteuse sur mesure.
+          </p>
+          <h3 className="font-[family-name:var(--font-manrope)] text-lg font-semibold text-[var(--ts-navy)]">
+            Peut-on produire directement à partir du prototype ?
+          </h3>
+          <p>
+            Rarement. Un prototype montre que l&apos;idée fonctionne, pas qu&apos;elle peut être fabriquée en volume, testée unité par unité et certifiée. Produire un produit IoT en série suppose des composants de série, un boîtier outillé, des bancs de test et la conformité réglementaire : c&apos;est le rôle des étapes EVT, DVT et PVT. Les sauter déplace généralement les problèmes vers la production, où ils coûtent le plus cher.
           </p>
           <h3 className="font-[family-name:var(--font-manrope)] text-lg font-semibold text-[var(--ts-navy)]">
             Si le module radio est certifié, faut-il encore tester le produit ?

@@ -10,9 +10,9 @@ import { buildAlternates, buildOpenGraph } from "@/i18n/config";
 import { blogPostingJsonLd, serializeJsonLd } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "LoRaWAN for Agriculture: Planning a Farm Network | PawSync",
+  title: "LoRaWAN for Agriculture: Gateways & Farm Network Planning | PawSync",
   description:
-    "How to plan a LoRaWAN network for a farm: gateway placement and height, realistic range, EU868 vs. US915, airtime limits, battery life, public vs. private.",
+    "How to plan and install a LoRaWAN farm network: choosing a gateway for agriculture, antenna height, realistic range, EU868 vs. US915 and battery life.",
   alternates: buildAlternates("en", "blog/lorawan-farm-network-planning"),
   openGraph: buildOpenGraph("en", "blog/lorawan-farm-network-planning", {
     url: "/blog/lorawan-farm-network-planning/og.jpg",
@@ -168,6 +168,75 @@ export default function BlogArticleLorawanFarmNetwork() {
           </ul>
 
           <h2 className="font-[family-name:var(--font-manrope)] text-xl font-bold text-[var(--ts-navy)]">
+            Choosing a LoRaWAN gateway for agriculture
+          </h2>
+          <p>
+            Gateways look similar on paper, but a farm is a harder place for them than an office. When comparing
+            models, check:
+          </p>
+          <ul className="list-disc space-y-2 pl-6">
+            <li>
+              <strong>Outdoor rating.</strong> A gateway that lives on a mast or silo needs a weatherproof
+              enclosure (IP65 or better), an operating range that covers local winters and summers, and protection
+              from condensation. An indoor gateway can work if only the antenna goes outside, but then the cable
+              between them must be short and low-loss.
+            </li>
+            <li>
+              <strong>Regional variant.</strong> Gateways are built for one frequency plan. An EU868 gateway will
+              not work in a US915 deployment, and for US915 it must be set to the same sub-band as the devices.
+            </li>
+            <li>
+              <strong>External antenna connector.</strong> A gateway with a connector for an external antenna lets
+              you mount a better antenna higher up. A collinear omnidirectional antenna suits a central gateway; a
+              directional antenna can reach a distant field or a neighbouring site.
+            </li>
+            <li>
+              <strong>Backhaul options.</strong> Ethernet, Wi-Fi or a built-in cellular modem. On farms where the
+              office is far from the best mounting point, a cellular gateway often avoids running a long cable.
+            </li>
+            <li>
+              <strong>Power input.</strong> Power over Ethernet simplifies mast installs, because one cable carries
+              both data and power. Solar sites need a gateway with low, predictable consumption.
+            </li>
+            <li>
+              <strong>Management.</strong> Remote monitoring, firmware updates and alerts when the gateway goes
+              offline. An unnoticed gateway failure is a common reason a whole farm network goes quiet.
+            </li>
+          </ul>
+
+          <h2 className="font-[family-name:var(--font-manrope)] text-xl font-bold text-[var(--ts-navy)]">
+            Installing a farm network, step by step
+          </h2>
+          <ol className="list-decimal space-y-2 pl-6">
+            <li>
+              <strong>Survey first.</strong> Test signal from the planned gateway position to every sensor location
+              before buying hardware in quantity.
+            </li>
+            <li>
+              <strong>Mount the gateway and antenna.</strong> Fix the antenna as high as practical, keep it clear of
+              metal roofs and other antennas, seal outdoor connectors and fit surge protection with proper
+              grounding.
+            </li>
+            <li>
+              <strong>Connect and register.</strong> Bring up backhaul, register the gateway on the network server
+              and check that it shows as online.
+            </li>
+            <li>
+              <strong>Install one sensor of each type.</strong> Confirm each type joins, reports at the expected
+              interval and sends sensible values before installing the rest.
+            </li>
+            <li>
+              <strong>Roll out and record.</strong> Install the remaining devices, noting each one&apos;s ID, location
+              and mounting height, so faults can be traced later.
+            </li>
+            <li>
+              <strong>Watch the first weeks.</strong> Check signal strength, spreading factor and missed messages per
+              device. Devices that are always at the highest spreading factor are candidates for a better position
+              or a second gateway.
+            </li>
+          </ol>
+
+          <h2 className="font-[family-name:var(--font-manrope)] text-xl font-bold text-[var(--ts-navy)]">
             Public, community or private network?
           </h2>
           <p>
@@ -237,6 +306,12 @@ export default function BlogArticleLorawanFarmNetwork() {
           </h3>
           <p>
             A LoRaWAN gateway can receive messages from a large number of devices, and at typical farm reporting rates — one small message every few minutes to every hour — gateway capacity is rarely the limiting factor. Airtime is: devices using high spreading factors occupy the channel longer, so good coverage (allowing lower spreading factors) helps both battery life and capacity.
+          </p>
+          <h3 className="font-[family-name:var(--font-manrope)] text-lg font-semibold text-[var(--ts-navy)]">
+            Do I need an indoor or outdoor LoRaWAN gateway?
+          </h3>
+          <p>
+            What matters most is where the antenna is. An indoor gateway with its antenna outside on a short, low-loss cable can work well; a gateway inside a metal or concrete building with its antenna inside usually covers far less. If the best mounting point is a mast or silo away from power and internet, an outdoor gateway with Power over Ethernet or cellular backhaul is usually the simpler install.
           </p>
           <h3 className="font-[family-name:var(--font-manrope)] text-lg font-semibold text-[var(--ts-navy)]">
             Can LoRaWAN carry images or video?

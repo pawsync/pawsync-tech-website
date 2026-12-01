@@ -59,8 +59,8 @@ export const blogPostDates = {
   "blog/virtual-fencing-collars": { published: "2026-11-06T00:30:00+05:00" },
   "blog/livestock-monitoring-sensors": { published: "2026-11-06T00:30:00+05:00" },
   "blog/poultry-house-air-quality-sensors": { published: "2026-11-06T00:30:00+05:00" },
-  "blog/iot-hardware-development-process": { published: "2026-11-06T00:30:00+05:00" },
-  "blog/lorawan-farm-network-planning": { published: "2026-11-06T00:30:00+05:00" },
+  "blog/iot-hardware-development-process": { published: "2026-11-06T00:30:00+05:00", modified: { fr: "2026-12-01T22:00:00+05:00" } },
+  "blog/lorawan-farm-network-planning": { published: "2026-11-06T00:30:00+05:00", modified: { en: "2026-12-01T22:00:00+05:00", de: "2026-12-01T22:00:00+05:00" } },
   // December 2026: English-only posts.
   "blog/gps-cattle-tracking": { published: "2026-12-01T21:00:00+05:00" },
   "blog/cattle-health-monitoring-sensors": { published: "2026-12-01T21:00:00+05:00" },
