@@ -17,6 +17,36 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    title: "GPS-Ortung für Rinder: Ohrmarke oder Halsband, LoRaWAN oder Satellit",
+    excerpt: "Wie Rinder-Tracker funktionieren, Ohrmarke vs. Halsband bei Genauigkeit und Akku, und wann LoRaWAN, Mobilfunk oder Satellit passt.",
+    href: "/de/blog/gps-cattle-tracking",
+    image: "/blog/gps-cattle-tracking/diagram-de.webp",
+  },
+  {
+    title: "Gesundheitsüberwachung bei Rindern: Brunst, Kalbung und Krankheit erkennen",
+    excerpt: "Wie Aktivitäts-, Wiederkau- und Liegezeitsensoren Brunst, Kalbung und beginnende Erkrankungen melden – und wie man die Alarmqualität bewertet.",
+    href: "/de/blog/cattle-health-monitoring-sensors",
+    image: "/blog/cattle-health-monitoring-sensors/diagram-de.webp",
+  },
+  {
+    title: "Tränkenüberwachung per Fernzugriff",
+    excerpt: "Ultraschall-, Druck- und Schwimmersensoren, LoRaWAN oder Satellit – und Alarme, die Leckagen melden, bevor die Tiere ohne Wasser sind.",
+    href: "/de/blog/livestock-water-trough-monitoring",
+    image: "/blog/livestock-water-trough-monitoring/diagram-de.webp",
+  },
+  {
+    title: "Alarmanlagen für Geflügelställe: Was überwacht werden sollte",
+    excerpt: "Temperatur, Strom, Lüftung und Wasser: Was eine Stall-Alarmanlage überwachen sollte und wie Alarme schnell jemanden erreichen.",
+    href: "/de/blog/poultry-house-alarm-systems",
+    image: "/blog/poultry-house-alarm-systems/diagram-de.webp",
+  },
+  {
+    title: "Bodenfeuchtesensoren für die smarte Bewässerung",
+    excerpt: "Kapazitive Sensoren, TDR, Tensiometer und Granulatsensoren – dazu Einbautiefe, Kalibrierung und Funkanbindung.",
+    href: "/de/blog/soil-moisture-sensors-smart-irrigation",
+    image: "/blog/soil-moisture-sensors-smart-irrigation/diagram-de.webp",
+  },
+  {
     title: "Virtueller Weidezaun: Wie GNSS-Halsbänder funktionieren",
     excerpt: "Geofencing im Halsband, Abfolge von Ton- und Stromsignal, Energiebedarf – und die aktuelle Rechtslage in Deutschland und Österreich.",
     href: "/de/blog/virtual-fencing-collars",

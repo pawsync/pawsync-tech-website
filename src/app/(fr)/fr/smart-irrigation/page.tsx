@@ -154,6 +154,10 @@ const scope: ServiceScopeCopy = {
       "href": "/fr/blog/lorawan-farm-network-planning"
     },
     {
+      "label": "Capteurs d'humidité du sol pour l'irrigation (article)",
+      "href": "/fr/blog/soil-moisture-sensors-smart-irrigation"
+    },
+    {
       "label": "Développement de produits IoT",
       "href": "/fr/custom-electronics"
     }

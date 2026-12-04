@@ -154,6 +154,10 @@ const scope: ServiceScopeCopy = {
       "href": "/de/blog/lorawan-farm-network-planning"
     },
     {
+      "label": "Bodenfeuchtesensoren für die smarte Bewässerung (Artikel)",
+      "href": "/de/blog/soil-moisture-sensors-smart-irrigation"
+    },
+    {
       "label": "IoT-Elektronik entwickeln",
       "href": "/de/custom-electronics"
     }

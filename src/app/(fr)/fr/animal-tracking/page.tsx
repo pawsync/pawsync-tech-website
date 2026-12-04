@@ -132,6 +132,10 @@ const scope: ServiceScopeCopy = {
     {
       "label": "Planifier un réseau LoRaWAN agricole (article)",
       "href": "/fr/blog/lorawan-farm-network-planning"
+    },
+    {
+      "label": "Suivi GPS des bovins : boucle ou collier (article)",
+      "href": "/fr/blog/gps-cattle-tracking"
     }
   ],
   "note": "Cette section décrit des services d'ingénierie sur mesure. Les modèles de référence présentés sur notre page Projets sont des concepts et des prototypes, et non des produits à acheter."

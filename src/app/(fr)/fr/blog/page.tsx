@@ -17,6 +17,36 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    title: "Suivi GPS des bovins : boucle ou collier, LoRaWAN ou satellite",
+    excerpt: "Fonctionnement des traceurs pour bovins, boucle ou collier côté précision et batterie, et quand choisir LoRaWAN, le cellulaire ou le satellite.",
+    href: "/fr/blog/gps-cattle-tracking",
+    image: "/blog/gps-cattle-tracking/diagram-fr.webp",
+  },
+  {
+    title: "Santé des bovins : détecter chaleurs, vêlages et maladies",
+    excerpt: "Comment les capteurs d'activité, de rumination et de couchage signalent chaleurs, vêlages et maladies débutantes, et comment juger les alertes.",
+    href: "/fr/blog/cattle-health-monitoring-sensors",
+    image: "/blog/cattle-health-monitoring-sensors/diagram-fr.webp",
+  },
+  {
+    title: "Surveillance à distance des abreuvoirs",
+    excerpt: "Capteurs à ultrasons, de pression et à flotteur, liaison LoRaWAN ou satellite, et alertes qui repèrent les fuites avant que les animaux manquent d'eau.",
+    href: "/fr/blog/livestock-water-trough-monitoring",
+    image: "/blog/livestock-water-trough-monitoring/diagram-fr.webp",
+  },
+  {
+    title: "Alarmes pour bâtiments avicoles : que surveiller",
+    excerpt: "Température, électricité, ventilation et eau : ce qu'une alarme de bâtiment avicole doit surveiller, et comment faire parvenir vite les alertes.",
+    href: "/fr/blog/poultry-house-alarm-systems",
+    image: "/blog/poultry-house-alarm-systems/diagram-fr.webp",
+  },
+  {
+    title: "Capteurs d'humidité du sol pour l'irrigation intelligente",
+    excerpt: "Capacitifs, TDR, tensiomètres et sondes à matrice granulaire, plus la profondeur d'installation, l'étalonnage et la connectivité sans fil.",
+    href: "/fr/blog/soil-moisture-sensors-smart-irrigation",
+    image: "/blog/soil-moisture-sensors-smart-irrigation/diagram-fr.webp",
+  },
+  {
     title: "Clôture virtuelle : comment fonctionnent les colliers GNSS",
     excerpt: "Géorepérage dans le collier, séquence signal sonore puis impulsion, autonomie de la batterie et cadre réglementaire selon les pays.",
     href: "/fr/blog/virtual-fencing-collars",
