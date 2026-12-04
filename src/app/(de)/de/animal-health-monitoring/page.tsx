@@ -157,6 +157,10 @@ const scope: ServiceScopeCopy = {
     {
       "label": "Sensoren für die Nutztierüberwachung erklärt",
       "href": "/de/blog/livestock-monitoring-sensors"
+    },
+    {
+      "label": "Wie Sensoren Brunst, Kalbung und Krankheit erkennen (Artikel)",
+      "href": "/de/blog/cattle-health-monitoring-sensors"
     }
   ],
   "note": "Dieser Abschnitt beschreibt individuelle Engineering-Dienstleistungen. Geräte zur Gesundheitsüberwachung unterstützen die tierärztliche Diagnose, ersetzen sie aber nicht. Referenzdesigns auf unserer Projektseite sind Konzepte und Prototypen, keine käuflichen Produkte."

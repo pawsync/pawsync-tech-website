@@ -157,6 +157,10 @@ const scope: ServiceScopeCopy = {
     {
       "label": "Les capteurs de suivi du bétail expliqués",
       "href": "/fr/blog/livestock-monitoring-sensors"
+    },
+    {
+      "label": "Détecter chaleurs, vêlages et maladies avec des capteurs (article)",
+      "href": "/fr/blog/cattle-health-monitoring-sensors"
     }
   ],
   "note": "Cette section décrit des services d'ingénierie sur mesure. Les dispositifs de suivi de la santé aident au diagnostic vétérinaire mais ne le remplacent pas. Les conceptions de référence de notre page Projets sont des concepts et des prototypes, et non des produits disponibles à l'achat."

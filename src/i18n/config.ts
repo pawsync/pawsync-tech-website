@@ -62,17 +62,17 @@ export const routeLastModified: Record<Route, string | Record<Locale, string>> =
   about: "2026-11-26",
   "animal-health-monitoring": "2026-11-22",
   "animal-tracking": { en: "2026-11-22", de: "2026-10-27", fr: "2026-10-27" },
-  blog: { en: "2026-12-01", de: "2026-11-06", fr: "2026-11-06" },
+  blog: "2026-12-04",
   "blog/iot-hardware-development-process": { en: "2026-11-06", de: "2026-11-06", fr: "2026-12-01" },
   "blog/livestock-monitoring-sensors": "2026-11-06",
   "blog/lorawan-farm-network-planning": { en: "2026-12-01", de: "2026-12-01", fr: "2026-11-06" },
   "blog/poultry-house-air-quality-sensors": "2026-11-06",
   "blog/virtual-fencing-collars": "2026-11-06",
-  "blog/cattle-health-monitoring-sensors": "2026-12-01",
-  "blog/gps-cattle-tracking": "2026-12-01",
-  "blog/livestock-water-trough-monitoring": "2026-12-01",
-  "blog/poultry-house-alarm-systems": "2026-12-01",
-  "blog/soil-moisture-sensors-smart-irrigation": "2026-12-01",
+  "blog/cattle-health-monitoring-sensors": { en: "2026-12-01", de: "2026-12-04", fr: "2026-12-04" },
+  "blog/gps-cattle-tracking": { en: "2026-12-01", de: "2026-12-04", fr: "2026-12-04" },
+  "blog/livestock-water-trough-monitoring": { en: "2026-12-01", de: "2026-12-04", fr: "2026-12-04" },
+  "blog/poultry-house-alarm-systems": { en: "2026-12-01", de: "2026-12-04", fr: "2026-12-04" },
+  "blog/soil-moisture-sensors-smart-irrigation": { en: "2026-12-01", de: "2026-12-04", fr: "2026-12-04" },
   contact: "2026-10-02",
   "custom-electronics": "2026-10-04",
   "emergency-detection": "2026-11-22",
@@ -96,11 +96,6 @@ export const routeLastModified: Record<Route, string | Record<Locale, string>> =
 // alternates and the language switcher so they never point at a missing
 // translation.
 export const routeLocales: Partial<Record<Route, readonly Locale[]>> = {
-  "blog/cattle-health-monitoring-sensors": ["en"],
-  "blog/gps-cattle-tracking": ["en"],
-  "blog/livestock-water-trough-monitoring": ["en"],
-  "blog/poultry-house-alarm-systems": ["en"],
-  "blog/soil-moisture-sensors-smart-irrigation": ["en"],
 };
 
 export function localesFor(route: string): readonly Locale[] {

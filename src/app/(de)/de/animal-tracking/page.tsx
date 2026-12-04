@@ -132,6 +132,10 @@ const scope: ServiceScopeCopy = {
     {
       "label": "LoRaWAN-Netz für den Hof planen (Artikel)",
       "href": "/de/blog/lorawan-farm-network-planning"
+    },
+    {
+      "label": "GPS-Ortung für Rinder: Ohrmarke oder Halsband (Artikel)",
+      "href": "/de/blog/gps-cattle-tracking"
     }
   ],
   "note": "Dieser Bereich beschreibt individuelle Engineering-Dienstleistungen. Referenzdesigns auf unserer Projektseite sind Konzepte und Prototypen, keine käuflichen Produkte."
