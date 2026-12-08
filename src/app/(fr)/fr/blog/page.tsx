@@ -17,6 +17,18 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    title: "Alimentation automatique des bovins : repousse-fourrage et robots",
+    excerpt: "Repousse-fourrage, cuisine d'alimentation et robot : fonctionnement, temps de travail gagné et capteurs qui rendent le système fiable.",
+    href: "/fr/blog/automatic-feeding-systems-cattle",
+    image: "/blog/automatic-feeding-systems-cattle/diagram-fr.webp",
+  },
+  {
+    title: "Automatisation en élevage avicole : régulation, ventilation et capteurs",
+    excerpt: "Ce que pilote un régulateur de bâtiment avicole, le passage de la ventilation minimale au tunnel, et les capteurs qui fiabilisent l'automatisation.",
+    href: "/fr/blog/poultry-farm-automation",
+    image: "/blog/poultry-farm-automation/diagram-fr.webp",
+  },
+  {
     title: "Suivi GPS des bovins : boucle ou collier, LoRaWAN ou satellite",
     excerpt: "Fonctionnement des traceurs pour bovins, boucle ou collier côté précision et batterie, et quand choisir LoRaWAN, le cellulaire ou le satellite.",
     href: "/fr/blog/gps-cattle-tracking",

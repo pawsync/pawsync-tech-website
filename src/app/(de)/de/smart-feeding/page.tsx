@@ -132,6 +132,10 @@ const scope: ServiceScopeCopy = {
     {
       "label": "Vom Prototyp zur Serie (Artikel)",
       "href": "/de/blog/iot-hardware-development-process"
+    },
+    {
+      "label": "Automatische Fütterungssysteme für Rinder (Artikel)",
+      "href": "/de/blog/automatic-feeding-systems-cattle"
     }
   ],
   "note": "Dieser Bereich beschreibt individuelle Engineering-Dienstleistungen. Referenzdesigns auf unserer Projektseite sind Konzepte und Prototypen, keine käuflichen Produkte."

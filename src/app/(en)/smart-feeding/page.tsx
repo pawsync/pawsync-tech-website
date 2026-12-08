@@ -132,6 +132,10 @@ const scope: ServiceScopeCopy = {
     {
       "label": "From prototype to production (article)",
       "href": "/blog/iot-hardware-development-process"
+    },
+    {
+      "label": "Automatic feeding systems for cattle (article)",
+      "href": "/blog/automatic-feeding-systems-cattle"
     }
   ],
   "note": "This section describes custom engineering services. Reference designs on our Projects page are concepts and prototypes, not products available to purchase."

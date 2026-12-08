@@ -17,6 +17,18 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    title: "Automatic Feeding Systems for Cattle: Feed Pushers and Feeding Robots",
+    excerpt: "Feed pushers, feed kitchens and feeding robots: how they work, what they save in labour, and the sensors that keep them reliable.",
+    href: "/blog/automatic-feeding-systems-cattle",
+    image: "/blog/automatic-feeding-systems-cattle/diagram.webp",
+  },
+  {
+    title: "Poultry Farm Automation: Controllers, Ventilation and Sensors",
+    excerpt: "What a poultry house controller runs, how ventilation moves from minimum to tunnel mode, and the sensors that make automation reliable.",
+    href: "/blog/poultry-farm-automation",
+    image: "/blog/poultry-farm-automation/diagram.webp",
+  },
+  {
     title: "GPS Cattle Tracking: Ear Tags vs Collars, LoRaWAN vs Satellite",
     excerpt: "How cattle trackers work, ear tags vs collars on accuracy and battery, and when to choose LoRaWAN, cellular or satellite.",
     href: "/blog/gps-cattle-tracking",
