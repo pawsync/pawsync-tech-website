@@ -62,6 +62,8 @@ export const blogPostDates = {
   "blog/iot-hardware-development-process": { published: "2026-11-06T00:30:00+05:00", modified: { fr: "2026-12-01T22:00:00+05:00" } },
   "blog/lorawan-farm-network-planning": { published: "2026-11-06T00:30:00+05:00", modified: { en: "2026-12-01T22:00:00+05:00", de: "2026-12-01T22:00:00+05:00" } },
   // December 2026: English-only posts.
+  "blog/automatic-feeding-systems-cattle": { published: "2026-12-08T16:00:00+05:00" },
+  "blog/poultry-farm-automation": { published: "2026-12-08T16:00:00+05:00" },
   "blog/gps-cattle-tracking": { published: "2026-12-01T21:00:00+05:00" },
   "blog/cattle-health-monitoring-sensors": { published: "2026-12-01T21:00:00+05:00" },
   "blog/livestock-water-trough-monitoring": { published: "2026-12-01T21:00:00+05:00" },

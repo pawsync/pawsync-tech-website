@@ -155,6 +155,14 @@ const scope: ServiceScopeCopy = {
     {
       "label": "Ein LoRaWAN-Netz für den Hof planen",
       "href": "/de/blog/lorawan-farm-network-planning"
+    },
+    {
+      "label": "Automatisierung im Geflügelstall (Artikel)",
+      "href": "/de/blog/poultry-farm-automation"
+    },
+    {
+      "label": "Automatische Fütterungssysteme für Rinder (Artikel)",
+      "href": "/de/blog/automatic-feeding-systems-cattle"
     }
   ],
   "note": "Dieser Abschnitt beschreibt individuelle Engineering-Dienstleistungen. Referenzdesigns auf unserer Projektseite sind Konzepte und Prototypen, keine käuflichen Produkte."

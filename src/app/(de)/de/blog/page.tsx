@@ -17,6 +17,18 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    title: "Automatische Fütterungssysteme für Rinder: Anschieber und Fütterungsroboter",
+    excerpt: "Futteranschieber, Futterküche und Fütterungsroboter: wie sie funktionieren, was sie an Arbeitszeit sparen und welche Sensoren sie zuverlässig machen.",
+    href: "/de/blog/automatic-feeding-systems-cattle",
+    image: "/blog/automatic-feeding-systems-cattle/diagram-de.webp",
+  },
+  {
+    title: "Automatisierung im Geflügelstall: Steuerung, Lüftung und Sensoren",
+    excerpt: "Was ein Stallcomputer steuert, wie die Lüftung von Mindest- zu Tunnellüftung wechselt und welche Sensoren die Automatisierung zuverlässig machen.",
+    href: "/de/blog/poultry-farm-automation",
+    image: "/blog/poultry-farm-automation/diagram-de.webp",
+  },
+  {
     title: "GPS-Ortung für Rinder: Ohrmarke oder Halsband, LoRaWAN oder Satellit",
     excerpt: "Wie Rinder-Tracker funktionieren, Ohrmarke vs. Halsband bei Genauigkeit und Akku, und wann LoRaWAN, Mobilfunk oder Satellit passt.",
     href: "/de/blog/gps-cattle-tracking",

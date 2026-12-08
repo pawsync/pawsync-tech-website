@@ -155,6 +155,14 @@ const scope: ServiceScopeCopy = {
     {
       "label": "Planifier un réseau LoRaWAN agricole",
       "href": "/fr/blog/lorawan-farm-network-planning"
+    },
+    {
+      "label": "Automatisation en élevage avicole (article)",
+      "href": "/fr/blog/poultry-farm-automation"
+    },
+    {
+      "label": "Alimentation automatique des bovins (article)",
+      "href": "/fr/blog/automatic-feeding-systems-cattle"
     }
   ],
   "note": "Cette section décrit des services d'ingénierie sur mesure. Les conceptions de référence de notre page Projets sont des concepts et des prototypes, et non des produits disponibles à l'achat."
